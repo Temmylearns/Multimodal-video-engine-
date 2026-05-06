@@ -1,0 +1,79 @@
+notes for the fusion
+- how to load the fast API _  python -m uvicorn backend.app:app --reload --port 8000
+http://127.0.0.1:8000/docs
+then get different free open source packages for the object identification 
+
+Spatial Reasoning
+Activate it
+
+    Windows: venv\Scripts\activate
+            nemo-env\Scripts\activate
+
+Running as a module :+ python -m backend.scripts.run_pipeline
+clear to make sure there is no err 
+
+Instead of extracting frames at a fixed FPS, 
+we apply an event-driven extraction strategy where frames are saved
+ only when YOLO detects a change in visible objects.
+
+ Object Detection Models
+ EfficentDET- better accuracy
+  Cascade R-CNN - High accuracy but Slow
+  Faster R-CNN, EfficientDet, or DETR
+
+
+  2/16/2026
+  - i am going to work on the json file showing up and being accepted and making a seperate place for the input maybe 
+  - the i want to work on the connecting the json to the llms and working with that.
+
+
+  docker run --name illusion-container -e POSTGRES_USER=myuser -e POSTGRES_PASSWORD=mypassword -e POSTGRES_DB=mydatabase -p 5432:5432 -d postgres
+  postegress oassword is enioluwa 
+  port is 5433
+
+  docker-compose down -v  # The -v deletes the old (empty) volume
+docker-compose up -d
+
+  docker stuff https://dev.to/nhannguyenuri/setting-up-postgresql-in-docker-a-step-by-step-guide-3gc4
+
+  next steps is to make sure that the json goes into the right database 
+  then i need it to connect embedding 
+  print("this is the json path ", manifest_path)
+
+  command to see database docker exec -it illusion-container psql -U myuser -d mydatabase -c "SELECT * FROM video_manifest;" terminal 
+  next steps 
+  adding vector column and then embedding models 
+
+
+
+make it pull from the session to pull from the vector 
+
+video converter:
+
+The json for the insomina 
+
+
+
+
+
+where i am choosing stt models  word error rate 
+https://modal.com/blog/open-source-stt
+couldn't use the canary one because its too big 
+
+choosing object detection MAP
+
+
+make sure to empty the database at every start 
+
+
+Object detection 
+whta i am using to rank it https://huggingface.co/spaces/hf-vision/object_detection_leaderboard
+using the AP metrics (average precision) general object detection performance
+https://huggingface.co/jozhang97/deta-swin-large -55.6
+
+
+https://github.com/onnx/models?tab=readme-ov-file#object_detection
+
+whisper is the most accurate 
+yolo11 is better i think from book (8) to 11 
+vit_gpt/detr
