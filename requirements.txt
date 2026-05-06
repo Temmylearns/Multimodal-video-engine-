@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+requests
+ffmpeg-python
+torch
+transformers
+sentence-transformers
+onnxruntime
+Pillow
+ultralytics
+matplotlib
+vosk
+nemo-toolkit
+psycopg2-binary
+python-multipart
