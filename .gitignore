@@ -45,12 +45,12 @@ logs/
 .env.local
 
 # Project-specific: Ignore uploads, outputs, model directories and large model files
-backend/data/
-backend/uploads/
-backend/outputs/
+backend/data/uploads/
+backend/data/outputs/
 backend/models/
 models/
-
+*.mp4
+*.wav
 # AI/ML models and large binary files
 *.pt
 *.onnx
