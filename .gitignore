@@ -45,6 +45,7 @@ logs/
 .env.local
 
 # Project-specific: Ignore uploads, outputs, model directories and large model files
+backend/data/
 backend/uploads/
 backend/outputs/
 backend/models/
